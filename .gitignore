@@ -1,0 +1,9 @@
+/target/
+/work/
+/dist/
+/outputs/
+*.log
+*.tmp
+.idea/
+*.iml
+.vscode/
